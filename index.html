@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guillermo de Jesús Sánchez Velázquez - CV</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0d0d0d;
+            color: #eaeaea;
+        }
+
+        header {
+            background: #111;
+            padding: 2rem 1rem;
+            text-align: center;
+            border-bottom: 4px solid #00e676; /* Verde neon */
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+            color: #00e676;
+        }
+
+        header .fecha {
+            margin-top: .3rem;
+            font-weight: 300;
+            color: #ff9100; /* Naranja */
+            font-size: 1rem;
+        }
+
+        /* Menú */
+        nav {
+            background: #141414;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: .8rem;
+            padding: 1rem 0;
+            border-bottom: 3px solid #ff9100;
+        }
+
+        nav button {
+            background: transparent;
+            border: 2px solid #00e676;
+            padding: .6rem 1.2rem;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+
+        nav button:hover {
+            background: #00e676;
+            color: black;
+            transform: scale(1.05);
+        }
+
+        /* Contenido */
+        section {
+            display: none;
+            max-width: 900px;
+            margin: 2rem auto;
+            background: #1a1a1a;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 15px rgba(0, 255, 0, 0.12);
+        }
+
+        section.active {
+            display: block;
+        }
+
+        h3 {
+            border-left: 6px solid #ff9100;
+            padding-left: .5rem;
+            font-size: 1.4rem;
+            color: #00e676;
+        }
+
+        ul li {
+            margin-bottom: .5rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Guillermo de Jesús Sánchez Velázquez</h1>
+    <p class="fecha">Actualizado: 23/11/2025</p>
+</header>
+
+<nav>
+    <button onclick="showSection('datos')">Datos Personales</button>
+    <button onclick="showSection('academica')">Ciclo de Estudios</button>
+    <button onclick="showSection('experiencia')">Experiencia</button>
+    <button onclick="showSection('cursos')">Cursos</button>
+</nav>
+
+<section id="datos" class="active">
+    <h3>Datos Personales</h3>
+    <ul>
+        <li><strong>Nombre:</strong> Guillermo de Jesús Sánchez Velázquez</li>
+        <li><strong>Edad:</strong> 23 años</li>
+        <li><strong>Fecha de nacimiento:</strong> 5 de febrero del 2002</li>
+    </ul>
+</section>
+
+<section id="academica">
+    <h3>Ciclo de Estudios</h3>
+    <ul>
+        <li><strong>Carrera técnica aeronáutica en aviación general:</strong> 2020–2023</li>
+        <li><strong>Posgrado en radiocomunicaciones de uso restringido-militar:</strong> 2023–202?</li>
+    </ul>
+</section>
+
+<section id="experiencia">
+    <h3>Experiencia</h3>
+    <ul>
+        <li><strong>Transportes Aéreos Pegaso:</strong> 2021–2025</li>
+        <li><strong>Aeropuertos de la Ciudad de México (ASA):</strong> 2021–2025</li>
+        <li><strong>C.H.C:</strong> 2021–2025</li>
+    </ul>
+</section>
+
+<section id="cursos">
+    <h3>Cursos</h3>
+    <ul>
+        <li>S.A.R (Search and Rescue) – Transportes Aéreos Pegaso</li>
+        <li>AutoCAD Nivel Intermedio</li>
+    </ul>
+</section>
+
+<script>
+function showSection(id) {
+    document.querySelectorAll("section").forEach(sec => sec.classList.remove("active"));
+    document.getElementById(id).classList.add("active");
+}
+</script>
+
+</body>
+</html>
